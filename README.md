@@ -1,7 +1,7 @@
 # Explainable AI Corporate Distress Early-Warning System
 ## Live demo
 
-[Open the Corporate Distress Early-Warning System](https://corporate-distress-ai-gss87.streamlit.app)
+[Open the live application](https://corporate-distress-ai-gss07.streamlit.app)
 
 A reproducible machine-learning project that estimates one-year-ahead corporate distress risk using company financial ratios.
 
