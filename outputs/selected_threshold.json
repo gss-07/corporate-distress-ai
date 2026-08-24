@@ -1,0 +1,12 @@
+{
+  "selection_rule": "highest_threshold_meeting_target_recall",
+  "target_recall": 0.7,
+  "threshold": 0.09,
+  "precision": 0.35365853658536583,
+  "recall": 0.7073170731707317,
+  "balanced_accuracy": 0.8054767184035476,
+  "false_warnings": 106,
+  "missed_distress": 24,
+  "detected_distress": 58,
+  "total_warnings": 164
+}
